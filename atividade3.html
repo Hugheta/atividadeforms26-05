@@ -10,12 +10,14 @@
 
   <script>
     function cadastrar() {
-      var n = document.getElementById("nome").value;
-      var e = document.getElementById("email").value;
-      var s = document.getElementById("senha").value;
-      var msg = document.getElementById("msg");
+      let n = document.getElementById("nome").value;
+      let e = document.getElementById("email").value;
+      let s = document.getElementById("senha").value;
+      let msg = document.getElementById("msg");
 
-      if (!n || !e || !s) msg.textContent = "Preencha todos os campos";
+      if (n == "") msg.textContent = "Preencha o nome";
+      else if (e == "") msg.textContent = "Preencha o email";
+      else if (s == "") msg.textContent = "Preencha a senha";
       else if (s.length < 6) msg.textContent = "Senha muito curta";
       else msg.textContent = "Cadastro realizado com sucesso";
     }
