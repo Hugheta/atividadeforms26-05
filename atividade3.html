@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+  <input id="nome" placeholder="Nome"><br>
+  <input id="email" placeholder="Email"><br>
+  <input id="senha" placeholder="Senha"><br>
+  <button onclick="cadastrar()">Cadastrar</button>
+  <p id="msg"></p>
+
+  <script>
+    function cadastrar() {
+      var n = document.getElementById("nome").value;
+      var e = document.getElementById("email").value;
+      var s = document.getElementById("senha").value;
+      var msg = document.getElementById("msg");
+
+      if (!n || !e || !s) msg.textContent = "Preencha todos os campos";
+      else if (s.length < 6) msg.textContent = "Senha muito curta";
+      else msg.textContent = "Cadastro realizado com sucesso";
+    }
+  </script>
+
+</body>
+</html>
